@@ -14,7 +14,7 @@ Las alertas estándar del Estado dependen del clasificador de bienes y servicios
 - En departamentos como **Boyacá (42,7%)**, **Norte de Santander (42,4%)**, **Valle del Cauca (41,5%)** y **Bolívar (40,4%)**, más de 4 de cada 10 procesos carecen de código UNSPSC válido.
 
 ### 2. Baja concurrencia real: casi la mitad de los procesos con ofertas recibe un único proponente
-En el universo total con conteo de ofertas registrado en 2026 (**59.865 procesos**), **29.308 (48,96%) registraron 1 sola propuesta** (promedio general de **3,28**). Al excluir del total general la contratación directa con ofertas (`3.734`) y las solicitudes de información RFI (`9.619`), quedan **46.512 procesos con ofertas**, de los cuales **22.009 (47,32%) recibieron un único oferente** (y excluyendo adicionalmente el régimen especial con ofertas dentro del Top 10, el indicador se mantiene en **45,46%**: `18.608` de `40.935`):
+En el universo total con conteo de ofertas registrado en 2026 (**59.865 procesos**), **29.308 (48,96%) registraron 1 sola propuesta** (promedio general de **3,28**). Al excluir del total general la contratación directa con ofertas (`3.734`) y las solicitudes de información RFI (`9.619`), quedan **46.512 procesos con ofertas**, de los cuales **22.009 (47,32%) recibieron un único oferente** (y excluyendo también el régimen especial con ofertas, el indicador queda en **44,99%**: `18.733` de `41.640`):
 - En **Selección Abreviada de Menor Cuantía** (la modalidad natural de las PYMEs), el **56,2%** tuvo un solo oferente.
 - Incluso en **Licitación pública**, el **50,3%** recibió una única propuesta.
 
@@ -33,7 +33,7 @@ El consolidado vigente del [Plan Anual de Adquisiciones en LicitUp](https://lici
 
 ## Competencia por Modalidad — Top 10 por Volumen (2026)
 
-Tabla en CSV: [`modalidades-2026.csv`](./modalidades-2026.csv) *(Top 10 modalidades por volumen, que concentran 888.541 de los 890.783 procesos de 2026 y 59.160 de los 59.865 procesos con ofertas registradas)*.
+Tabla en CSV: [`modalidades-2026.csv`](./modalidades-2026.csv) *(Top 10 modalidades por volumen, que concentran 888.541 de los 890.783 procesos de 2026 y 59.160 de los 59.865 procesos con ofertas registradas). El «—» en la tabla (y `0` en el CSV) en Contratación régimen especial y Contratación directa indica que sus procesos con ofertas registradas se reportan en las filas «(con ofertas)» (4.872 y 3.734 respectivamente), no que esas modalidades no reciban ofertas.*
 
 | Modalidad | Procesos 2026 | Con ofertas (>0) | Único oferente | % Único oferente | Promedio oferentes |
 | :--- | ---: | ---: | ---: | ---: | ---: |
